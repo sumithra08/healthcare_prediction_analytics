@@ -154,9 +154,9 @@ shap>=0.42
 
 ## 👤 Author
 
-**[Your Name]**
+**SUMITHRA M**
 Data Analytics Intern
-[LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/yourusername)
+[LinkedIn](https://linkedin.com/in/sumithra08) | [GitHub](https://github.com/sumithra08)
 
 ---
 
